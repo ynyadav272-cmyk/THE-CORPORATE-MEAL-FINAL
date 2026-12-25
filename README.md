@@ -1,103 +1,90 @@
-# 🍱 The Corporate Meal
+# 🍱 THE CORPORATE MEAL
+
 ### Smart Corporate Meal Subscription & Food Ordering Platform
 
-A modern full-stack meal subscription and food ordering platform designed for working professionals who want healthy, protein-rich, calorie-conscious meals delivered to their workplace.
-
-The Corporate Meal provides personalized meal options, nutrition tracking, subscription plans, online ordering, and a seamless food-shopping experience through a responsive web application.
+<p align="center">
+  <b>Eat Smart. Stay Strong. Work Better.</b>
+  <br/>
+  A modern full-stack food ordering platform focused on healthy meals, high-protein nutrition, and corporate meal subscriptions.
+</p>
 
 <p align="center">
+  <a href="https://corporate-meal-frontend.onrender.com">
+    <img src="https://img.shields.io/badge/🌐_VISIT_LIVE_WEBSITE-FFB800?style=for-the-badge&logoColor=white" alt="Live Website"/>
+  </a>
+  <a href="https://github.com/ynyadav272-cmyk/THE-CORPORATE-MEAL-FINAL">
+    <img src="https://img.shields.io/badge/GITHUB-REPOSITORY-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+  </a>
+</p>
 
-**🌐 Live Application:** https://corporate-meal-frontend.onrender.com
+<p align="center">
+  <a href="https://corporate-meal-frontend.onrender.com">Live Application</a> •
+  <a href="https://the-corporate-meal-backend.onrender.com/api/v1">Backend API</a> •
+  <a href="https://github.com/ynyadav272-cmyk/THE-CORPORATE-MEAL-FINAL">Source Code</a>
+</p>
 
-**⚙️ Backend API:** https://the-corporate-meal-backend.onrender.com/api/v1
-
+<p align="center">
+  <img src="https://img.shields.io/badge/Frontend-React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Language-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Backend-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Framework-Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Database-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Deployment-Render-46E3B7?style=flat-square&logo=render&logoColor=black"/>
 </p>
 
 ---
 
-## 📸 Application Preview
+## 🌐 Live Project
 
-### 1. Home Page
-The landing page introduces the platform, highlights its nutritional benefits, showcases featured meals, and provides navigation to explore the menu and subscription plans.
-
-![Home Page](docs/screenshots/homepage.png)
-
-### 2. High-Protein Meal Catalog
-Displays meals with food images, descriptions, prices, nutritional information, and dietary labels.
-
-![Meal Catalog](docs/screenshots/meal-catalog.png)
-
-### 3. Subscription Plans
-Users can choose from three subscription levels based on their nutritional goals.
-
-![Subscription Plans](docs/screenshots/subscription-plans.png)
-
-### 4. How It Works
-Explains the meal ordering and delivery process.
-
-### 5. User Authentication
-Registration, login, and password recovery interfaces.
-
-![Login](docs/screenshots/login.png)
-
-![Signup](docs/screenshots/signup.png)
-
-### 6. Shopping Cart
-Users can review selected meals, adjust quantities, remove items, and proceed to checkout.
-
-![Shopping Cart](docs/screenshots/cart.png)
-
-### 7. Wishlist
-Allows users to save favorite meals and move them into their shopping cart.
-
-![Wishlist](docs/screenshots/wishlist.png)
-
-### 8. Order Confirmation
-Displays successful order placement, order number, selected meals, and total amount.
-
-![Order Confirmation](docs/screenshots/order-confirmation.png)
-
-### 9. Customer Dashboard
-Provides an overview of the user's subscription, weekly meals, average ratings, wallet balance, and meal exploration options.
-
-![Dashboard](docs/screenshots/dashboard.png)
+<blockquote>
+  <h3>Experience The Corporate Meal</h3>
+  Explore the deployed application and experience its meal catalog, nutrition information, subscription plans, shopping cart, wishlist, customer dashboard, and ordering interface.
+  <br/><br/>
+  <b>Website:</b> https://corporate-meal-frontend.onrender.com
+  <br/>
+  <b>Backend:</b> https://the-corporate-meal-backend.onrender.com/api/v1
+</blockquote>
 
 ---
 
-## ✨ Key Features
+## 📖 Overview
 
-### 1. Modern Landing Page
-- Responsive and attractive homepage.
-- Promotional banners and free-trial messaging.
-- Featured high-protein meals.
-- Nutritional highlights.
-- Quick navigation to menu, login, and subscription plans.
+**The Corporate Meal** is a full-stack corporate food ordering and meal subscription platform designed for working professionals who want convenient access to healthy, protein-rich, and calorie-conscious meals.
 
-### 2. Advanced Meal Management
-- Complete meal catalog.
-- Meal categorization.
-- Protein-tier-based filtering.
-- Vegetarian, non-vegetarian, and vegan labels.
-- Individual meal descriptions.
-- Food images and pricing.
-- Allergen information.
-- Nutritional breakdown for each meal.
+The platform provides a modern food-shopping experience where customers can:
 
-### 3. Nutrition Tracking
+- Explore a variety of healthy meals and beverages.
+- Filter meals based on protein categories.
+- Compare nutritional values and meal prices.
+- Explore subscription plans.
+- Create and manage customer accounts.
+- Add products to their shopping cart.
+- Save favorite meals in their wishlist.
+- Place food orders and view order details.
+- Access a personalized customer dashboard.
 
-Every meal displays its nutritional information:
+The application combines a React and TypeScript frontend with a Java Spring Boot backend and a PostgreSQL database.
 
-| Nutritional Value | Description |
+## ✨ Core Features
+
+| Feature | Description |
 |---|---|
-| Protein | Protein content in grams |
-| Carbohydrates | Carbohydrate content in grams |
-| Fats | Fat content in grams |
-| Calories | Total calories per meal |
-| Allergens | Ingredients that may cause allergies |
+| Modern Homepage | Promotional banners, featured meals and navigation |
+| Meal Catalog | Browse meals with descriptions, images and prices |
+| Protein Filtering | LITE, PRO and ELITE categories |
+| Nutrition Details | Protein, carbs, fats and calories |
+| Beverage Catalog | Juices, smoothies and protein drinks |
+| Subscription Plans | Three nutrition-focused subscription tiers |
+| Authentication | Registration, login and password recovery |
+| Shopping Cart | Add, remove and update meal quantities |
+| Wishlist | Save favorite meals and move them to cart |
+| Order Management | Place orders and review order details |
+| Customer Dashboard | Account overview and meal statistics |
+| Responsive UI | Modern and responsive application interface |
 
-### 4. Subscription Management
+## 🥗 Meal Categories
 
-Three subscription plans are available:
+The application organizes its food catalog into three protein tiers.
 
 | Plan | Protein Range | Price |
 |---|---:|---:|
@@ -105,153 +92,101 @@ Three subscription plans are available:
 | PRO | 35–45g | ₹349/meal |
 | ELITE | 50–60g | ₹499/meal |
 
-**LITE**
-- Five meals per week.
-- Vegetarian and vegan options.
-- Calorie-counted meals.
-- Office delivery.
+### Nutrition Information
 
-**PRO**
-- Five meals per week.
-- All dietary types.
-- Macro tracking.
-- Priority delivery.
-- Two free meal swaps per week.
+Every meal can display:
 
-**ELITE**
-- Five meals per week.
-- All dietary types.
-- Custom macros.
-- Chef-curated ingredients.
-- Nutrition consultation.
+- Protein content.
+- Carbohydrate content.
+- Fat content.
+- Total calories.
+- Allergen information.
 
-### 5. User Authentication
-- User registration.
-- Secure login.
-- Email-based account identification.
-- Password recovery interface.
-- JWT-based authentication.
-- Protected user sessions.
+## 🧩 Application Modules
 
-### 6. Shopping Cart
-- Add meals to cart.
-- Increase or decrease quantities.
-- Remove individual items.
-- Automatic subtotal calculation.
-- Cart item count.
-- Checkout functionality.
-
-### 7. Wishlist Management
-- Add meals to wishlist.
-- View saved meals.
-- Remove meals from wishlist.
-- Move saved meals into the shopping cart.
-
-### 8. Order Management
-- Place meal orders.
-- Generate order confirmation.
-- Display order ID.
-- Show ordered meal details.
-- Calculate total order amount.
-- View previous orders.
-
-### 9. Customer Dashboard
-- Personalized welcome message.
-- Active subscription overview.
-- Weekly meal count.
-- Average meal rating.
-- Wallet balance.
-- Quick access to meal browsing.
-
-### 10. Responsive User Interface
-- Clean and modern design.
-- Reusable interface components.
-- Responsive meal cards.
-- Consistent navigation.
-- Mobile-friendly layouts.
-
----
+1. **Home Module** – Landing page, promotions and featured meals.
+2. **Meal Management Module** – Meal browsing, categorization and filtering.
+3. **Beverage Module** – Protein drinks, juices and smoothies.
+4. **Subscription Module** – LITE, PRO and ELITE subscription options.
+5. **Authentication Module** – Registration, login and password recovery.
+6. **Cart Module** – Product selection and quantity management.
+7. **Wishlist Module** – Saved meal management.
+8. **Order Module** – Order placement and order history.
+9. **Dashboard Module** – Personalized customer information.
 
 ## 🛠️ Technology Stack
 
-| Layer | Technology |
-|---|---|
-| Frontend | React.js |
-| Programming Language | TypeScript |
-| Build Tool | Vite |
-| Styling | Tailwind CSS |
-| API Communication | Axios |
-| Backend | Java |
-| Backend Framework | Spring Boot |
-| Database | PostgreSQL |
-| Caching | Redis |
-| Authentication | JWT |
-| Containerization | Docker |
-| Deployment | Render |
-| Version Control | Git & GitHub |
+### Frontend
+- React.js
+- TypeScript
+- Vite
+- Tailwind CSS
+- Axios
 
----
+### Backend
+- Java
+- Spring Boot
+- Maven
+- REST API
+- JWT Authentication
+
+### Database & Infrastructure
+- PostgreSQL
+- Redis
+- Docker
+- Git
+- GitHub
+- Render
 
 ## 🏗️ System Architecture
 
-The application follows a frontend-backend architecture.
+The application follows a client-server architecture with separate frontend and backend responsibilities.
 
 ```text
-             USER
-               |
-               v
-      REACT + TYPESCRIPT
-          FRONTEND
-               |
-               v
-          AXIOS API
-          REQUESTS
-               |
-               v
-       SPRING BOOT BACKEND
-               |
-        +------+------+
-        |             |
-        v             v
-    POSTGRESQL       REDIS
-     DATABASE        CACHE
-        |             |
-        +------+------+
-               |
-               v
-       RESPONSE TO USER
+                 CUSTOMER
+                    |
+                    v
+        +-------------------------+
+        |     REACT FRONTEND      |
+        |    TYPESCRIPT + VITE    |
+        +-------------------------+
+                    |
+                    v
+        +-------------------------+
+        |      AXIOS CLIENT       |
+        |       REST APIs         |
+        +-------------------------+
+                    |
+                    v
+        +-------------------------+
+        |     SPRING BOOT         |
+        |       BACKEND           |
+        +-------------------------+
+                    |
+          +---------+---------+
+          |                   |
+          v                   v
+   +-------------+      +-------------+
+   | POSTGRESQL  |      |    REDIS    |
+   |  DATABASE   |      |    CACHE    |
+   +-------------+      +-------------+
+          |                   |
+          +---------+---------+
+                    |
+                    v
+             API RESPONSE
+                    |
+                    v
+             REACT FRONTEND
+                    |
+                    v
+                CUSTOMER
 ```
-
-### Frontend Responsibilities
-- User interface and navigation.
-- Meal catalog rendering.
-- Authentication interfaces.
-- Cart and wishlist interactions.
-- Dashboard presentation.
-- Backend API integration.
-
-### Backend Responsibilities
-- REST API endpoints.
-- Business logic.
-- Authentication and authorization.
-- Meal and subscription management.
-- Cart and order processing.
-- Database operations.
-
-### Database Responsibilities
-- Persistent application data.
-- User information.
-- Meal records.
-- Subscription information.
-- Cart and wishlist records.
-- Order information.
-
----
 
 ## 📂 Project Structure
 
 ```text
-THE-CORPORATE-MEAL/
+THE-CORPORATE-MEAL-FINAL/
 │
 ├── backend/
 │   ├── src/
@@ -279,29 +214,23 @@ THE-CORPORATE-MEAL/
 │   └── vite.config.ts
 │
 ├── docs/
-│   └── screenshots/
-│
 ├── docker-compose.yml
-├── README.md
-└── .gitignore
+├── .gitignore
+└── README.md
 ```
 
----
-
-## ⚙️ Installation and Setup
+## ⚙️ Getting Started
 
 ### Prerequisites
 
-Install the following:
+- Java JDK
+- Maven
+- Node.js and npm
+- PostgreSQL
+- Redis
+- Git
 
-- Java (compatible with the backend configuration).
-- Maven.
-- Node.js and npm.
-- PostgreSQL.
-- Redis.
-- Git.
-
-### Step 1: Clone the Repository
+### 1. Clone Repository
 
 ```bash
 git clone https://github.com/ynyadav272-cmyk/THE-CORPORATE-MEAL-FINAL.git
@@ -309,37 +238,29 @@ git clone https://github.com/ynyadav272-cmyk/THE-CORPORATE-MEAL-FINAL.git
 cd THE-CORPORATE-MEAL-FINAL
 ```
 
-### Step 2: Configure the Backend
-
-Navigate to the backend directory:
+### 2. Start Backend
 
 ```bash
 cd backend
-```
-
-Configure the database, Redis, and authentication settings using your local environment configuration.
-
-Run the backend:
-
-```bash
 ./mvnw spring-boot:run
 ```
 
-### Step 3: Configure the Frontend
+Backend URL:
+
+```text
+http://localhost:8080
+```
+
+### 3. Start Frontend
 
 Open another terminal:
 
 ```bash
 cd frontend
-```
-
-Install dependencies:
-
-```bash
 npm install
 ```
 
-Configure the frontend environment file:
+Create a `.env` file:
 
 ```env
 VITE_API_BASE_URL=http://localhost:8080/api/v1
@@ -351,92 +272,91 @@ Start the development server:
 npm run dev
 ```
 
-### Step 4: Open the Application
-
-Frontend:
+Frontend URL:
 
 ```text
 http://localhost:5173
 ```
 
-Backend:
+### 4. Production Build
 
-```text
-http://localhost:8080
+```bash
+npm run build
 ```
 
----
+## 🔐 Security
 
-## 🌍 Deployment
+Security-related implementation includes:
 
-The application is deployed using Render.
+- JWT-based authentication.
+- Protected user sessions.
+- Backend authorization.
+- Environment-based configuration.
+- Separation of frontend and backend services.
 
-| Component | Deployment |
+Sensitive credentials and production secrets should always be stored outside the public repository.
+
+## ☁️ Deployment
+
+The application is deployed on Render.
+
+| Service | Platform |
 |---|---|
 | Frontend | Render Static Site |
 | Backend | Render Web Service |
 | Database | PostgreSQL |
 | Cache | Redis |
 
-**Live URLs**
+### Production Environment
 
-- Frontend: https://corporate-meal-frontend.onrender.com
-- Backend: https://the-corporate-meal-backend.onrender.com/api/v1
+**Live Website:**  
+https://corporate-meal-frontend.onrender.com
 
----
-
-## 🔐 Environment Configuration
-
-Keep sensitive configuration in environment variables rather than committing credentials to GitHub.
-
-Example frontend configuration:
-
-```env
-VITE_API_BASE_URL=http://localhost:8080/api/v1
-```
-
-Backend configuration should include the required database connection, Redis connection, JWT secret, and other application settings.
-
-Never publish database passwords, private keys, JWT secrets, or production credentials.
-
----
-
-## 🎯 Project Objectives
-
-1. Build a modern corporate meal ordering platform.
-2. Provide protein-focused meal recommendations.
-3. Simplify meal subscription management.
-4. Enable convenient online food ordering.
-5. Display nutritional information transparently.
-6. Implement secure user authentication.
-7. Provide a personalized customer dashboard.
-8. Build a scalable full-stack application.
-
----
+**Backend API:**  
+https://the-corporate-meal-backend.onrender.com/api/v1
 
 ## 🚀 Future Enhancements
 
-- Online payment gateway integration.
+- Payment gateway integration.
 - Real-time order tracking.
 - Delivery partner dashboard.
-- Admin analytics dashboard.
-- Advanced nutritional recommendations.
+- Advanced admin analytics.
+- Personalized meal recommendations.
 - Email and SMS notifications.
-- Subscription renewal automation.
-- Customer feedback and rating system.
+- Automated subscription renewal.
+- Customer reviews and ratings.
+
+## 🎓 Key Learning Outcomes
+
+This project demonstrates practical knowledge of:
+
+- Full-stack web application development.
+- Component-based frontend architecture.
+- Java and Spring Boot development.
+- RESTful API integration.
+- Database design and management.
+- Authentication and authorization.
+- Application deployment.
+- Git and GitHub version control.
+
+## 👨‍💻 Developer
+
+**Akhilesh Kumar Yadav**
+
+Master of Computer Applications (MCA)
+
+**Project:** The Corporate Meal
+
+**Domain:** Full-Stack Development | FoodTech | E-commerce
+
+**GitHub:** [ynyadav272-cmyk](https://github.com/ynyadav272-cmyk)
 
 ---
 
-## 👨‍💻 Development
-
-**Project:** The Corporate Meal  
-**Category:** Full-Stack Web Application  
-**Domain:** FoodTech / E-commerce / Health & Nutrition
-
----
-
-## ⭐ Support
-
-If you find this project interesting, consider giving the repository a star on GitHub.
-
-**The Corporate Meal — Eat Smart. Stay Strong. Work Better.**
+<p align="center">
+  <b>⭐ If you like this project, consider giving it a star!</b>
+  <br/><br/>
+  <b>THE CORPORATE MEAL</b>
+  <br/>
+  Eat Smart. Stay Strong. Work Better.
+</p>
